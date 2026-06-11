@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.weather-anyang-alert</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/env</string>
+        <string>/Library/Frameworks/Python.framework/Versions/3.14/bin/python3</string>
+        <string>/Users/zws6/grok-telegram-bridge/weather/weather_monitor.py</string>
+        <string>--once</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>30</integer>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>/Users/zws6/.grok/weather/stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/zws6/.grok/weather/stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>GROK_HOME</key>
+        <string>/Users/zws6/.grok</string>
+        <key>PYTHONUNBUFFERED</key>
+        <string>1</string>
+        <!-- 安全方式：用 launchctl setenv 或编辑下面注入 GMAIL_* 密码（优先级高于 config.json） -->
+    </dict>
+    <key>WorkingDirectory</key>
+    <string>/Users/zws6</string>
+</dict>
+</plist>
